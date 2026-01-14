@@ -27,12 +27,6 @@ img {
       padding: 25px;
       justify-content: flex-end;
       gap: 20px;
-      background-color: rgb(203, 200, 200);
-      width: 90%;
-      position: fixed;
-      top: 0;
-      border-radius: 5px;
-
       .nav-items {
         display: flex;
         align-items: center;
@@ -962,6 +956,7 @@ Typically targets mobile devices */
 @media only screen and (max-width: 800px) {
   .header {
     .navbar {
+      background-color: none;
       .nav-items {
         display: none !important;
       }
