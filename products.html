@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Header section starts  -->
+    <div class="header">
+      <div class="container">
+        <div class="navbar">
+          <div class="nav-items">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="">Account</a>
+          </div>
+          <a href="cart.html"
+            ><img
+              class="cart"
+              src="assets/images/cart.png"
+              alt="Cart"
+              width="30px"
+              height="30px"
+          /></a>
+          <label for="menu-toggle" class="menu-icon">
+            <img src="assets/images/menu.png" alt="Menu" />
+          </label>
+        </div>
+
+        <input type="checkbox" name="" id="menu-toggle" />
+        <div class="hidden-nav-items">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="">Account</a>
+        </div>
+      </div>
+    </div>
+    <!-- Header section ends  -->
+
+    <!-- All product section start -->
+    <div class="allProductsContainer">
+      <div class="allProductsLabel">
+        <h2>All Products</h2>
+        <select>
+          <option value="select">Select Option</option>
+          <option value="sortbyprice">Sort By Price</option>
+          <option value="sortbypopularity">Sort By Popularity</option>
+          <option value="sortbyrating">Sort By Rating</option>
+          <option value="sortbysale">Sort By Sale</option>
+        </select>
+      </div>
+
+      <div
+        class="feature-products"
+        style="padding: 0px; margin: unset; max-width: unset"
+      >
+        <div class="product-container">
+          <a
+            class="products-card"
+            href="products-details.html"
+            style="text-decoration: none"
+          >
+            <img
+              src="assets/images/product-1.jpg"
+              alt="products"
+              href="products-details.html"
+            />
+            <span class="product-title">Puma Gray Sports Shoes</span>
+            <div class="stars">
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/emptyStar.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+            </div>
+            <span class="product-pricing">₹95.00</span>
+          </a>
+          <div class="products-card">
+            <img src="assets/images/product-6.jpg" alt="products" />
+            <span class="product-title">Black Printed T-Shirt</span>
+            <div class="stars">
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/emptyStar.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+            </div>
+            <span class="product-pricing">₹55.00</span>
+          </div>
+          <div class="products-card">
+            <img src="assets/images/product-7.jpg" alt="products" />
+            <span class="product-title">HRX Set of 3 Socks</span>
+            <div class="stars">
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/emptyStar.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+            </div>
+            <span class="product-pricing">₹70.00</span>
+          </div>
+          <div class="products-card">
+            <img src="assets/images/product-8.jpg" alt="products" />
+            <span class="product-title">Black Fossil Watch</span>
+            <div class="stars">
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/emptyStar.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+            </div>
+            <span class="product-pricing">₹200.00</span>
+          </div>
+          <div class="products-card">
+            <img src="assets/images/product-9.jpg" alt="products" />
+            <span class="product-title">Black Sports Watch</span>
+            <div class="stars">
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/emptyStar.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+            </div>
+            <span class="product-pricing">₹150.00</span>
+          </div>
+          <div class="products-card">
+            <img src="assets/images/product-10.jpg" alt="products" />
+            <span class="product-title">Black HRX Shoes</span>
+            <div class="stars">
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/emptyStar.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+            </div>
+            <span class="product-pricing">₹80.00</span>
+          </div>
+          <div class="products-card">
+            <img src="assets/images/product-11.jpg" alt="products" />
+            <span class="product-title">Gray Nike Shoest</span>
+            <div class="stars">
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/emptyStar.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+            </div>
+            <span class="product-pricing">₹75.00</span>
+          </div>
+          <div class="products-card">
+            <img src="assets/images/product-12.jpg" alt="products" />
+            <span class="product-title">HRX Black Trackpants</span>
+            <div class="stars">
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/emptyStar.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+            </div>
+            <span class="product-pricing">₹75.00</span>
+          </div>
+          <div class="products-card">
+            <img src="assets/images/product-1.jpg" alt="products" />
+            <span class="product-title">Puma Gray Sports Shoes</span>
+            <div class="stars">
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/emptyStar.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+            </div>
+            <span class="product-pricing">₹95.00</span>
+          </div>
+          <div class="products-card">
+            <img src="assets/images/product-2.jpg" alt="products" />
+            <span class="product-title">Black Printed T-Shirt</span>
+            <div class="stars">
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/emptyStar.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+            </div>
+            <span class="product-pricing">₹55.00</span>
+          </div>
+          <div class="products-card">
+            <img src="assets/images/product-3.jpg" alt="products" />
+            <span class="product-title">HRX Set of 3 Socks</span>
+            <div class="stars">
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/emptyStar.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+            </div>
+            <span class="product-pricing">₹70.00</span>
+          </div>
+          <div class="products-card">
+            <img src="assets/images/product-4.jpg" alt="products" />
+            <span class="product-title">Black Fossil Watch</span>
+            <div class="stars">
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/star.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+              <img
+                src="assets/images/emptyStar.png"
+                alt="stars"
+                width="15px"
+                height="16px"
+              />
+            </div>
+            <span class="product-pricing">₹200.00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="nextPageButtonContainer">
+        <span class="nextPageButton">1</span>
+        <span class="nextPageButton">2</span>
+        <span class="nextPageButton">3</span>
+        <span class="nextPageButton">4</span>
+        <span class="nextPageButton">&#8594;</span>
+      </div>
+    </div>
+    <!-- Products section end -->
+
+    <!-- Footer section start -->
+    <div class="footer">
+      <div class="footerContainer">
+        <div class="footerColumn footerColumn1">
+          <h3>Download Our App</h3>
+          <p>Download App for Andriod and ios mobile phone</p>
+          <div class="footerStoreContainer">
+            <img src="assets/images/app-store.png" alt="App Store" />
+            <img src="assets/images/play-store.png" alt="Play Store" />
+          </div>
+        </div>
+
+        <div class="footerColumn footerColumn2">
+          <h3>Useful Links</h3>
+          <p>Coupons</p>
+          <p>Blog Post</p>
+          <p>Return Policy</p>
+          <p>Join Affiliate</p>
+        </div>
+
+        <div class="footerColumn footerColumn3">
+          <h3>Follow Us</h3>
+          <p><a href="https://facebook.com">Facebook</a></p>
+          <p><a href="https://twitter.com">Twitter</a></p>
+          <p><a href="https://instagram.com">Instagram</a></p>
+          <p><a href="https://youtube.com">Youtube</a></p>
+        </div>
+      </div>
+    </div>
+    <!-- Footer section ends -->
+  </body>
+</html>

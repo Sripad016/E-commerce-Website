@@ -1,0 +1,977 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+img {
+  border-radius: 6px;
+}
+/* Header starts */
+.header {
+  background-color: rgba(255, 255, 255, 0.7);
+
+  .container {
+    max-width: 1300px;
+    /* The max-width property sets the maximum width an element can grow to, even if the screen or  parent is larger. It is essential for responsive and readable layouts. 
+    Problem: On large screens, content becomes too wide and hard to read.
+    Solution: Limit content width and center it. */
+    margin: auto;
+    padding: 0px 25px;
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      padding: 25px;
+      justify-content: flex-end;
+      gap: 20px;
+
+      .nav-items {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+
+      a {
+        text-decoration: none;
+        color: #555;
+      }
+      a:hover {
+        color: #ff523b;
+      }
+
+      .menu-icon {
+        display: none;
+        width: 30px;
+        height: 30px;
+        img {
+          width: 100%;
+        }
+      }
+    }
+
+    #menu-toggle {
+      display: none;
+    }
+
+    .hidden-nav-items {
+      display: flex;
+      flex-direction: column;
+      background-color: #333;
+      align-items: flex-end;
+      gap: 10px;
+      max-height: 0;
+      transition: all 0.5s ease;
+      margin-bottom: 135px;
+
+      a {
+        color: #fff;
+        text-decoration: none;
+      }
+    }
+
+    .header-content {
+      margin-top: 80px;
+      display: flex;
+      align-items: center;
+
+      .header-content-item {
+        flex: 1;
+        /* flex: 1 makes an element take equal available space inside a flex container.It is equivalent to:
+        flex-grow: 1;
+        flex-shrink: 1;
+        flex-basis: 0%; */
+        h1 {
+          font-size: 50px;
+          line-height: 60px;
+          margin: 25px auto;
+        }
+        p {
+          color: #555;
+        }
+        img {
+          width: 100%;
+          padding: 50px 0px;
+        }
+        img:hover {
+          color: #ff523b;
+        }
+      }
+    }
+  }
+}
+/* Header ends */
+
+/* categories start */
+.categories {
+  margin: 80px 0px;
+
+  .container {
+    max-width: 1080px;
+    margin: auto;
+    padding: 0px 25px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+    img {
+      min-width: 250px;
+      margin-bottom: 30px;
+      flex-basis: 30%;
+      /* The image’s starting size is 30% of the flex container’s main axis.
+          If flex-direction: row (default):
+          30% = 30% of container width
+
+          If flex-direction: column:
+          30% = 30% of container height .
+
+          min-width : The image must not become smaller than 250px, no matter what.
+          
+          Container width = 1000px
+          30% of 1000px = 300px
+          300px ≥ 250px → image = 300px
+
+          Container width = 600px
+          30% of 600px = 180px
+          180px < 250px → image = 250px */
+      transition: transform 0.5s;
+    }
+    img:hover {
+      transform: translateY(-5px);
+    }
+  }
+}
+/* categories end */
+
+/* features products start */
+.feature-products {
+  max-width: 1080px;
+  margin: auto;
+  padding: 0px 25px;
+  display: flex;
+  flex-direction: column;
+
+  h2 {
+    color: #555;
+    line-height: 60px;
+    text-align: center;
+  }
+  .customUnderlineContainer {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 80px;
+    .customUnderline {
+      width: 80px;
+      height: 5px;
+      background-color: #ff523b;
+      border-radius: 5px;
+    }
+  }
+  .product-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+    .products-card {
+      display: flex;
+      flex-direction: column;
+      min-width: 200px;
+      padding: 10px;
+      margin-bottom: 50px;
+      flex-basis: calc(25% - 20px);
+      cursor: pointer;
+      transition: transform 0.5s;
+      /*  flex-basis: calc(25% - 20px) ⭐ (MOST IMPORTANT)
+          What is happening here?
+          The element wants to take one-fourth of the container width
+          But subtracts 20px to account for padding
+
+          Why subtract 20px?
+          Because:
+          padding: 10px;  left 10px + right 10px = 20px 
+
+          Without subtraction:
+          4 items × 25% = 100%
+          PLUS padding → items overflow to next line 
+
+          With subtraction:
+          Each item fits perfectly in one row */
+
+      .product-title {
+        color: #555;
+        margin-top: 10px;
+      }
+      .product-pricing {
+        color: #555;
+        font-size: 14px;
+      }
+    }
+    .products-card:hover {
+      transform: translateY(-5px);
+    }
+  }
+}
+/* features products end */
+
+/* Smart Watch Banner Starts */
+.smart-watch-banner {
+  margin-top: 80px;
+  padding: 30px 0px;
+  background-color: rgba(255, 255, 255, 0.7);
+
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1080px;
+    margin: auto;
+    padding: 0px 25px;
+    justify-content: space-around;
+    align-items: center;
+
+    .smart-watch-img-container {
+      flex: 1;
+      padding: 50px;
+      transition: transform 0.5s;
+
+      img {
+        width: 100%;
+      }
+    }
+    .smart-watch-img-container:hover {
+      transform: translateY(-5px);
+    }
+
+    .smart-watch-banner-content {
+      flex: 1;
+
+      .smart-watch-title {
+        color: #555;
+      }
+      .smart-watch-subtitle {
+        font-size: 50px;
+        line-height: 60px;
+        margin: 25px 0px;
+      }
+      .smart-watch-description {
+        color: #555;
+        font-size: 14px;
+      }
+      .smart-watch-button {
+        background-color: #fff;
+        color: #ff523b;
+        margin: 30px 0px;
+        padding: 10px 35px;
+        border-radius: 30px;
+        border: 1px solid #ff523b;
+        cursor: pointer;
+      }
+      .smart-watch-button:hover {
+        background-color: #ff523b;
+        color: #fff;
+      }
+    }
+  }
+}
+/* Smart Watch Banner Ends */
+
+/* Testimonial Start */
+.testimonialParentContainer {
+  padding-top: 80px;
+
+  .testimonialChildContainer {
+    max-width: 1080px;
+    margin: auto;
+    padding: 0px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+    .testimonialCards {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      cursor: pointer;
+      padding: 40px 20px 40px;
+      box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.1);
+      transition: transform 0.5s;
+      min-width: 250px;
+      margin-bottom: 30px;
+      flex-basis: calc(30% - 50px);
+
+      .testimonialContent {
+        font-size: 12px;
+        margin: 12px 0px;
+        color: #777;
+      }
+      .testimonialRatings {
+        padding-top: 20px;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+      }
+      .testimonialUser {
+        width: 80px;
+        margin-top: 20px;
+        border-radius: 50%;
+      }
+      h3 {
+        margin-top: 10px;
+        font-weight: 600;
+        color: #555;
+        font-size: 16px;
+      }
+    }
+    .testimonialCards:hover {
+      transform: translateY(-10px);
+    }
+  }
+
+  /* 
+  1️⃣ .testimonialChildContainer → FLEX PARENT
+  .testimonialChildContainer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  What this flex does 
+  Arranges multiple testimonial cards
+  Each .testimonialCards is treated as one flex item
+
+  Layout looks like:
+  [ Card ]   [ Card ]   [ Card ]
+
+  Even if you currently have one card, flex is written because:
+  You may add more cards later
+  Layout remains responsive
+
+  2️⃣ .testimonialCards → FLEX AGAIN (THIS IS KEY)
+  .testimonialCards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  Why flex AGAIN here?
+
+  Because .testimonialCards has 4 children:
+  <p> testimonialContent </p>
+  <div> testimonialRatings </div>
+  <img> testimonialUser </img>
+  <h3> Jean Rose </h3>
+
+  Flex is needed to control how THESE are arranged.
+
+  What happens WITHOUT display: flex here?
+  Default browser behavior (block layout):
+
+  <p>        (full width)
+  <div>      (full width)
+  <img>      (inline but weird alignment)
+  <h3>       (full width)
+
+  Problems:
+  Hard to center everything
+  Image won’t align nicely
+  Vertical spacing is inconsistent
+
+  What happens WITH display: flex; flex-direction: column?
+  Now .testimonialCards becomes a layout manager for its children:
+  ↓ (column direction)
+
+  Lorem ipsum text
+  ⭐⭐⭐⭐☆
+  [ user image ]
+  Jean Rose
+
+  | Property                 | Effect                           |
+  | ------------------------ | -------------------------------- |
+  | `flex-direction: column` | Stack items vertically           |
+  | `align-items: center`    | Center everything horizontally   |
+  | `text-align: center`     | Center text inside text elements | */
+}
+/* Testimonial ends */
+
+/* Branding starts */
+.brandingContainer {
+  margin: 80px auto;
+
+  .brandingContent {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1080px;
+    padding: 0px 25px;
+    margin: auto;
+    flex-wrap: wrap;
+
+    img {
+      cursor: pointer;
+      filter: grayscale(100%);
+      /* filter: grayscale(100%); is a CSS filter that converts an element (usually an image or video) to black & white by removing all color. */
+    }
+    img:hover {
+      filter: grayscale(0%);
+    }
+  }
+}
+/* Branding ends */
+
+.contact {
+  max-width: 600px;
+  margin: 80px auto;
+
+  .contactTitle {
+    border: 1px solid #ff523b;
+    border-radius: 8px;
+    color: #555;
+
+    legend {
+      text-align: center;
+      font-size: 20px;
+    }
+  }
+  .contactItems {
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 25px 0px;
+    margin: 20px auto;
+
+    input {
+      padding: 10px;
+      outline: none;
+      border: 1px solid #ff523b;
+      border-radius: 5px;
+      width: 100%;
+      color: #555;
+    }
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ff523b;
+      border-radius: 5px;
+      outline: none;
+      color: #555;
+    }
+    .submit {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ff523b;
+      border-radius: 5px;
+      background-color: #fff;
+      color: #ff523b;
+      transition: background 0.5s, color 0.5s;
+    }
+    .submit:hover {
+      background-color: #ff523b;
+      color: #fff;
+    }
+  }
+}
+
+/* Footer start */
+.footer {
+  background-color: #222831;
+  color: #eeeeef;
+  font-size: 14px;
+  padding: 60px 0 20px;
+  /*  | Position         | Value  |
+      | ---------------- | ------ |
+      | **Top**          | `60px` |
+      | **Left & Right** | `0`    |
+      | **Bottom**       | `20px` |
+  */
+
+  .footerContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    max-width: 1300px;
+    margin: auto;
+    padding: 0px 25px;
+
+    .footerColumn {
+      min-width: 250px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+    }
+    .footerColumn1 {
+      flex-basis: 30%;
+
+      h3 {
+        color: #ff523b;
+        margin-bottom: 20px;
+        font-weight: 500;
+      }
+      p {
+        color: #eeeeef;
+      }
+      .footerStoreContainer {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        margin-top: 20px;
+        cursor: pointer;
+
+        img {
+          width: 140px;
+          margin: 5px 0px;
+        }
+      }
+      h3:hover {
+        color: #fff;
+      }
+    }
+
+    .footerColumn {
+      min-width: 250px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+    }
+    .footerColumn2 {
+      flex: 1;
+      align-items: center;
+
+      h3 {
+        color: #ff523b;
+        margin-bottom: 20px;
+        font-weight: 500;
+      }
+      p {
+        color: #eeeeef;
+        margin-bottom: 10px;
+        cursor: pointer;
+        transition: color 0.5s ease;
+      }
+      p:hover {
+        color: #ff523b;
+      }
+      h3:hover {
+        color: #fff;
+      }
+    }
+
+    .footerColumn {
+      min-width: 250px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+    }
+    .footerColumn3 {
+      flex-basis: 12%;
+      align-items: center;
+
+      h3 {
+        color: #ff523b;
+        margin-bottom: 20px;
+        font-weight: 500;
+      }
+      p {
+        margin-bottom: 10px;
+        cursor: pointer;
+
+        a {
+          color: #eeeeef;
+          text-decoration: none;
+          transition: color 0.5s ease;
+        }
+      }
+      a:hover {
+        color: #ff523b;
+      }
+      h3:hover {
+        color: #fff;
+      }
+    }
+  }
+}
+/* Footer ends */
+
+/* All Products Section start */
+.allProductsContainer {
+  display: flex;
+  flex-direction: column;
+  max-width: 1080px;
+  padding: 0px 25px;
+  margin: auto;
+
+  .allProductsLabel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 100px 0px 50px;
+
+    select {
+      border: 1px solid #ff523b;
+      padding: 6px;
+      outline: none;
+      border-radius: 5px;
+    }
+  }
+
+  /* next page button start */
+  .nextPageButtonContainer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 80px;
+
+    .nextPageButton {
+      display: inline-block;
+      border: 1px solid #ff523b;
+      width: 40px;
+      height: 40px;
+      text-align: center;
+      line-height: 40px;
+      cursor: pointer;
+    }
+    .nextPageButton:hover {
+      background-color: #ff523b;
+      color: #fff;
+      border-radius: 5px;
+    }
+  }
+  /* next page button ends */
+}
+/* All Product Section ends */
+
+/* Product Details Section Starts */
+.productDetailsContainer {
+  margin-top: 80px;
+  max-width: 1080px;
+  margin: auto;
+  padding-left: 25px;
+  padding-right: 25px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  align-items: center;
+
+  .productDetailsContent {
+    flex-basis: calc(50% - 50px);
+    padding: 20px;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+  }
+  .productDetailsImg {
+    gap: 8px;
+    .productDetailsBigImg {
+      width: 100%;
+      border-top-right-radius: 6px;
+      border-top-left-radius: 6px;
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+      transition: transform 0.5s;
+    }
+    .productDetailsSmallImg {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      .productDetailsSmall {
+        flex-basis: 24%;
+
+        img {
+          width: 100%;
+          border-top-right-radius: 0;
+          border-top-left-radius: 0;
+          border-bottom-left-radius: 6px;
+          border-bottom-right-radius: 0px;
+          transition: transform 0.5s ease;
+        }
+        img:hover {
+          transform: translateY(-5px);
+        }
+      }
+    }
+    .productDetailsBigImg:hover {
+      transform: translateY(-5px);
+    }
+  }
+
+  .productDetailsText {
+    p {
+      color: #555;
+    }
+    h1 {
+      font-size: 50px;
+      line-height: 60px;
+      margin: 25px 0;
+    }
+    h4 {
+      font-size: 22px;
+      margin: 10px 0;
+      font-weight: bold;
+      color: #555;
+    }
+    select {
+      display: block;
+      padding: 10px;
+      margin-top: 20px;
+      border: 1.5px solid #ff523b;
+      outline: none;
+      width: fit-content;
+      border-radius: 5px;
+    }
+    .addToCartButtonWrapper {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      input {
+        width: 50px;
+        height: 40px;
+        padding-left: 10px;
+        font-size: 20px;
+        margin-right: 10px;
+        border: 1.5px solid #ff523b;
+        border-radius: 5px;
+        outline: none;
+      }
+      .addTocartButton {
+        display: inline-block;
+        background-color: #ff523b;
+        color: #fff;
+        padding: 12px 30px;
+        margin: 30px 0;
+        border: none;
+        border-radius: 8px;
+        transition: background 0.5s;
+        text-decoration: none;
+      }
+      .addTocartButton:hover {
+        background-color: #563434;
+      }
+    }
+    h3 {
+      margin-bottom: 10px;
+    }
+  }
+}
+/* Product Details Section Ends */
+
+/* Cart Section Starts */
+.cartSectionWrapper {
+  margin: 80px auto;
+  max-width: 1080px;
+  padding-left: 25px;
+  padding-right: 25px;
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    /* border-collapse: collapse; is a CSS table property that makes adjacent table cell borders merge into a single border instead of staying separate. */
+
+    th {
+      text-align: left;
+      padding: 15px 10px;
+      color: #fff;
+      background-color: #ff523b;
+      font-weight: normal;
+    }
+    th:last-child {
+      text-align: right;
+    }
+    td {
+      padding: 10px 5px;
+
+      .cartInfo {
+        display: flex;
+        flex-wrap: wrap;
+
+        img {
+          width: 80px;
+          height: 80px;
+          margin-right: 10px;
+          transition: transform 0.5s;
+        }
+
+        .cartInfoDetails {
+          display: flex;
+          flex-direction: column;
+          gap: 5px;
+          margin-top: 4px;
+
+          p {
+            color: #555;
+          }
+          small {
+            color: #555;
+          }
+          a {
+            width: 50px;
+            padding: 5px 10px;
+            border: 1px solid #ff523b;
+            color: #ff523b;
+            font-size: 12px;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+            margin-top: 4px;
+            outline: none;
+          }
+        }
+      }
+      input {
+        width: 40px;
+        height: 30px;
+        padding: 5px;
+        border: 1px solid #ff523b;
+        border-radius: 5px;
+        outline: none;
+      }
+    }
+    td:last-child {
+      text-align: right;
+    }
+  }
+
+  .totalPriceContainer {
+    display: flex;
+    justify-content: flex-end;
+
+    table {
+      max-width: 395px;
+      border-top: 3px solid #ff523b;
+    }
+
+    .checkoutButton {
+      display: inline-block;
+      background: #fff;
+      color: #ff523b;
+      padding: 8px 30px;
+      margin: 30px 0;
+      border-radius: 5px;
+      transition: background 0.5s;
+      border: 1px solid #ff523b;
+    }
+    .checkoutButton:hover {
+      background: #ff523b;
+      color: #fff;
+    }
+  }
+}
+/* Cart Section Ends */
+
+/* Media Queries start */
+
+/* @media : Tells the browser: “Apply CSS only under certain conditions” 
+screen : Targets screens (mobile, tablet, laptop)
+
+(max-width: 600px) :
+Applies CSS when screen width is 600px or less
+Typically targets mobile devices */
+@media only screen and (max-width: 600px) {
+  .header-content {
+    flex-direction: column;
+
+    h1,
+    p {
+      text-align: center;
+    }
+  }
+
+  .categories {
+    .container {
+      img {
+        flex-basis: 100%;
+      }
+    }
+  }
+
+  .product-container {
+    .products-card {
+      flex-basis: 100% !important;
+      /* !important forces a CSS rule to apply, ignoring all other normal CSS rules 
+      Overrides other flex-basis or width values */
+
+      .product-title,
+      .product-pricing,
+      .stars {
+        text-align: center;
+      }
+    }
+  }
+
+  .smart-watch-banner {
+    .container {
+      flex-direction: column;
+
+      .smart-watch-banner-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  }
+
+  .testimonialParentContainer {
+    .testimonialChildContainer {
+      .testimonialCards {
+        flex-basis: 100%;
+      }
+    }
+  }
+
+  .footer {
+    .footerContainer {
+      flex-direction: column;
+
+      .footerColumn1 {
+        align-items: center;
+
+        .footerStoreContainer {
+          flex-direction: column;
+        }
+      }
+    }
+  }
+  .contact {
+    max-width: 350px;
+
+    .contactItems {
+      max-width: 200px;
+
+      input,
+      textarea,
+      button {
+        width: 100%;
+      }
+    }
+  }
+}
+/* Media Queries end */
+
+/* Media Queries for header with different breakpoint  start*/
+@media only screen and (max-width: 800px) {
+  .header {
+    .navbar {
+      .nav-items {
+        display: none !important;
+      }
+      .menu-icon {
+        display: block !important;
+      }
+    }
+    #menu-toggle:checked ~ .hidden-nav-items {
+      max-height: 140px !important;
+      padding: 10px 50px 10px !important;
+      border-radius: 6px;
+
+      a:hover {
+        color: #ff523b;
+      }
+    }
+  }
+}
