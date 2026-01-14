@@ -27,6 +27,11 @@ img {
       padding: 25px;
       justify-content: flex-end;
       gap: 20px;
+      background-color: rgb(203, 200, 200);
+      width: 90%;
+      position: fixed;
+      top: 0;
+      border-radius: 5px;
 
       .nav-items {
         display: flex;
@@ -36,7 +41,7 @@ img {
 
       a {
         text-decoration: none;
-        color: #555;
+        color: #333;
       }
       a:hover {
         color: #ff523b;
