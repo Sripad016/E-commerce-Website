@@ -16,7 +16,6 @@ tablet, and desktop devices. The project is deployed using Netlify.
 
 - Fully responsive design for all screen sizes
 - Flexbox-based layout for alignment and spacing
-- Product grid with reusable product cards
 - Clean and modern user interface
 - Mobile-first design using media queries
 - Cross-browser compatibility
